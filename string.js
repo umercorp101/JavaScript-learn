@@ -36,3 +36,72 @@ console.log(myName2.slice(9, 13))
 console.log(myName2.indexOf("K"))
 console.log(myName2.lastIndexOf("U"))
 console.log(myName2.slice(14))
+
+let favoriteFruit = "I like Mangos"
+
+console.log(favoriteFruit.includes("love"))
+
+let favoriteCountry = "I am from Pakistan, I love Karachi"
+
+console.log(favoriteCountry.includes("Pakistan") )
+
+console.log(favoriteCountry.includes("lahore"))
+
+console.log(favoriteCountry.replace("Karachi", "Islamabad"))
+console.log(favoriteCountry.replace("Pakistan","China"))
+
+let name = "Muhammad Umer"
+let age = 17
+
+console.log(`I am ${name}, I am ${age} years old.`)
+
+{
+    let myName = "Muhammad Ali"
+    let myAge = 22
+    let myCity = "Karachi"
+    let myProfession = "Student"
+
+    console.log(`my name is ${myName},i am ${myAge} i am from ${myCity} my profession is ${myProfession} ` )
+    console.log("My name is ", myName, "I am ", myAge)
+}
+
+{
+    let firstName = "Muhammad"
+    let lastName = " Umer"
+
+    console.log(firstName)
+    console.log(lastName)
+
+    console.log(firstName.concat(lastName))
+
+   
+}
+
+
+{
+    let country = " pakistan"   
+    let city = "Karachi"
+    console.log(city.concat(country))
+}
+
+{
+    let branchCode = "143"
+    let accountNumber = "97235923"
+
+    console.log(branchCode.concat(accountNumber))
+
+}
+
+{
+    let website = "https://example.com"
+
+    console.log(website.startsWith("https:"))
+    console.log(website.endsWith(".pk"))
+}
+
+{
+    let myPhone = "iPhone 18 Pro Max"
+
+    console.log(myPhone.startsWith("iPhone"))
+    console.log(myPhone.startsWith("sumsung"))
+}
