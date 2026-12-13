@@ -25,3 +25,25 @@ let countryNames = ["Pakistan", "China", "USA", "Russia", "UAE"]
 
 countryNames.push("Canada")
 console.log(countryNames)
+
+countryNames.unshift("Turkey")
+console.log(countryNames)
+
+countryNames.shift()
+console.log(countryNames)
+
+countryNames.pop()
+console.log(countryNames)
+
+
+let phoneNames = ["Huawei", "iPhone", "Samsung", "Xiaomi"]
+
+phoneNames.unshift("infinix")
+console.log(phoneNames)
+
+phoneNames.push("oppo")
+console.log(phoneNames)
+phoneNames.shift()
+console.log(phoneNames)
+phoneNames.pop()
+console.log(phoneNames)
